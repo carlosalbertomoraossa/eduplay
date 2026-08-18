@@ -2,9 +2,9 @@
 
 Microservicio de autenticación de EduPlay.
 
-**Spec**: [`/specs/domains/auth/spec.md`](../../../../specs/domains/auth/spec.md)  
-**Contrato API**: [`/specs/apis/auth-service.openapi.yaml`](../../../../specs/apis/auth-service.openapi.yaml)  
-**Eventos**: [`/specs/events/asyncapi.yaml`](../../../../specs/events/asyncapi.yaml)
+**Spec**: [`.sdd/implemented/features/domain-auth/technical-specs.md`](../../../../.sdd/implemented/features/domain-auth/technical-specs.md)  
+**Contrato API**: [`.sdd/implemented/features/domain-auth/auth-service.openapi.yaml`](../../../../.sdd/implemented/features/domain-auth/auth-service.openapi.yaml)  
+**Eventos**: [`.sdd/implemented/features/event-catalog/asyncapi.yaml`](../../../../.sdd/implemented/features/event-catalog/asyncapi.yaml)
 
 ## Estructura
 
